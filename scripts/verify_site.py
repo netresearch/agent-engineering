@@ -19,7 +19,7 @@ from check_accessibility import check_accessibility  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 PUBLIC = ROOT / "public"
 
-BASE_URL = "https://netresearch.github.io/agent-engineering/"
+BASE_URL = "https://lufox-digital.github.io/agent-engineering/"
 
 errors: list[str] = []
 
@@ -59,7 +59,7 @@ HREFLANGS = (("de", BASE_URL), ("en", f"{BASE_URL}en/"), ("x-default", BASE_URL)
 
 # The page argues for source-of-truth discipline and ships self-contained: a
 # third-party font, script or image request contradicts its own text.
-ALLOWED_ASSET_PREFIXES = ("https://netresearch.github.io/",)
+ALLOWED_ASSET_PREFIXES = ("https://lufox-digital.github.io/",)
 
 
 def strip_markup(html: str) -> str:
@@ -120,7 +120,7 @@ def main() -> int:
             errors.append(f"{name}: {problem}")
 
         # The logo is an inline SVG; it must still appear exactly once.
-        logos = re.findall(r"<title>Netresearch DTT GmbH</title>", html)
+        logos = re.findall(r"<title>Lufox Digital GmbH</title>", html)
         if len(logos) != 1:
             errors.append(f"{name}: the logo appears {len(logos)} times, expected exactly once")
 

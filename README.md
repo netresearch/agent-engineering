@@ -1,11 +1,11 @@
-# Netresearch Agent Engineering
+# Lufox Agent Engineering
 
-Static, no-build landing page for the Netresearch Agent Engineering System —
+Static, no-build landing page for the Lufox Agent Engineering System —
 how real agent sessions become durable, verifiable, distributable engineering
 knowledge (retro → skills → checkpoints → harness → distribution).
 
-**Live:** https://netresearch.github.io/agent-engineering/ (German) ·
-https://netresearch.github.io/agent-engineering/en/ (English)
+**Live:** https://lufox-digital.github.io/agent-engineering/ (German) ·
+https://lufox-digital.github.io/agent-engineering/en/ (English)
 
 ## Files
 

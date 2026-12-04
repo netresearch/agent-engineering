@@ -1,16 +1,16 @@
-# Netresearch Agent Engineering System
+# Lufox Agent Engineering System
 
-> Reale Agentenarbeit wird bei Netresearch in dauerhaftes, prüfbares und verteilbares Engineering-Wissen überführt. Skills sind eine mögliche Ausgabe dieses Systems, nicht das System selbst.
+> Reale Agentenarbeit wird bei Lufox in dauerhaftes, prüfbares und verteilbares Engineering-Wissen überführt. Skills sind eine mögliche Ausgabe dieses Systems, nicht das System selbst.
 
-Canonical page: https://netresearch.github.io/agent-engineering/
-English version: https://netresearch.github.io/agent-engineering/en/
-Organization: Netresearch DTT GmbH
+Canonical page: https://lufox-digital.github.io/agent-engineering/
+English version: https://lufox-digital.github.io/agent-engineering/en/
+Organization: Lufox Digital GmbH
 Primary language: German
 Last reviewed: 2026-08-17
 
 ## Core answer
 
-The Netresearch Agent Engineering System is a closed learning and enforcement loop for coding agents:
+The Lufox Agent Engineering System is a closed learning and enforcement loop for coding agents:
 
 1. Real work exposes friction and reusable learnings.
 2. retro-skill classifies each learning by authority (who owns this truth?), enforceability, and reach.
@@ -61,13 +61,13 @@ Consolidating includes deleting: reconcile & prune, outcome grading and audit re
 
 ## Main components
 
-- https://github.com/netresearch/retro-skill
-- https://github.com/netresearch/agent-harness-skill
-- https://github.com/netresearch/skill-repo-skill
-- https://github.com/netresearch/automated-assessment-skill
-- https://github.com/netresearch/agent-system-evals
-- https://github.com/netresearch/composer-agent-skill-plugin
-- https://github.com/netresearch
+- https://github.com/lufox-digital/retro-skill
+- https://github.com/lufox-digital/agent-harness-skill
+- https://github.com/lufox-digital/skill-repo-skill
+- https://github.com/lufox-digital/automated-assessment-skill
+- https://github.com/lufox-digital/agent-system-evals
+- https://github.com/lufox-digital/composer-agent-skill-plugin
+- https://github.com/lufox-digital
 
 ## Page sections
 
