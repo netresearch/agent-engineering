@@ -1,10 +1,10 @@
 # AGENTS.md
 
-Static GitHub Pages site describing the Netresearch Agent Engineering System —
+Static GitHub Pages site describing the Lufox Agent Engineering System —
 the learning/enforcement loop behind retro-skill, skill-repo-skill,
 automated-assessment-skill and agent-harness-skill.
 
-Live: https://netresearch.github.io/agent-engineering/
+Live: https://lufox-digital.github.io/agent-engineering/
 
 ## Project Structure
 
@@ -50,7 +50,7 @@ Both run in CI on every push to `main`; a red gate blocks the deploy.
 
 - Keep the page static and self-contained: no third-party font, script,
   analytics or CSS request. `verify_site.py` enforces this.
-- The base URL `https://netresearch.github.io/agent-engineering/` appears in
+- The base URL `https://lufox-digital.github.io/agent-engineering/` appears in
   `index.html` (canonical/OG/JSON-LD), `robots.txt`, `sitemap.xml` and
   `llms.txt`; if the repo ever moves, change all of them together —
   `verify_site.py` pins them.
