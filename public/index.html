@@ -165,7 +165,9 @@
       /* Lufox design tokens (lufox-branding skill, references/colors.md).
          Brand blue #2563EB carries white text in both themes; as a text colour
          on the dark surface it is too dark (3.5:1), so --lx-accent-text switches
-         to brand-blue-light #60A5FA there. No gradients, no drop shadows. */
+         to brand-blue-light #60A5FA there. On the light blue tint behind badges
+         #2563EB drops below 4.5:1, so --lx-accent-on-tint uses #1D4ED8 in light.
+         No gradients, no drop shadows. */
       --lx-surface-100: #F5F3EE;
       --lx-surface-000: #FFFFFF;
       --lx-surface-200: color-mix(in srgb, var(--lx-ink) 5%, var(--lx-surface-100));
@@ -177,6 +179,7 @@
       --lx-brand-blue: #2563EB;
       --lx-on-blue: #FFFFFF;
       --lx-accent-text: #2563EB;
+      --lx-accent-on-tint: #1D4ED8;
       --lx-focus-ring: #2563EB;
       --lx-radius: 4px;
       --lx-max: 1180px;
@@ -195,6 +198,7 @@
       --lx-line: #F5F3EE29;
       --lx-line-strong: #F5F3EE;
       --lx-accent-text: #60A5FA;
+      --lx-accent-on-tint: #60A5FA;
       --lx-focus-ring: #60A5FA;
     }
 
@@ -208,6 +212,7 @@
         --lx-line: #F5F3EE29;
         --lx-line-strong: #F5F3EE;
         --lx-accent-text: #60A5FA;
+        --lx-accent-on-tint: #60A5FA;
         --lx-focus-ring: #60A5FA;
       }
     }
@@ -442,7 +447,7 @@
       height: 34px;
       border-radius: 50%;
       background: color-mix(in srgb, var(--lx-brand-blue) 13%, transparent);
-      color: var(--lx-accent-text);
+      color: var(--lx-accent-on-tint);
       font-family: var(--lx-font-display);
       font-weight: 800;
       margin-bottom: 24px;
@@ -494,7 +499,7 @@
       display: grid;
       place-items: center;
       border-radius: var(--lx-radius);
-      color: var(--lx-accent-text);
+      color: var(--lx-accent-on-tint);
       background: color-mix(in srgb, var(--lx-brand-blue) 12%, transparent);
       font-family: var(--lx-font-display);
       font-weight: 800;
@@ -591,7 +596,7 @@
       height: 42px;
       border-radius: 50%;
       background: color-mix(in srgb, var(--lx-brand-blue) 11%, transparent);
-      color: var(--lx-accent-text);
+      color: var(--lx-accent-on-tint);
       font-family: var(--lx-font-mono);
       font-weight: 700;
     }
