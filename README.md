@@ -19,8 +19,10 @@ https://lufox-digital.github.io/agent-engineering/en/ (English)
 - `public/robots.txt`, `public/sitemap.xml`
 - `public/llms.txt` — compact machine-readable knowledge summary
 
-No external JavaScript, CSS, analytics, tracking or font request. The CSS
-declares Netresearch's Raleway/Open Sans typography with system fallbacks.
+No external JavaScript, CSS, analytics, tracking or font request. The page
+uses the Lufox design: Manrope and IBM Plex fonts served from
+`public/assets/fonts/` (SIL Open Font License, licence files alongside) and
+the Lufox logo files in `public/assets/logos/`.
 
 ## Local AI behavior
 

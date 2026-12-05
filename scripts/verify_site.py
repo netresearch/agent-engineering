@@ -119,10 +119,25 @@ def main() -> int:
         for problem in check_accessibility(html):
             errors.append(f"{name}: {problem}")
 
-        # The logo is an inline SVG; it must still appear exactly once.
-        logos = re.findall(r"<title>Lufox Digital GmbH</title>", html)
-        if len(logos) != 1:
-            errors.append(f"{name}: the logo appears {len(logos)} times, expected exactly once")
+        # The header logo is the Lufox logo file pair: one image for light and
+        # one for dark surfaces, each exactly once, pointing at the shipped files.
+        for variant, logo_file in (
+            ("light", "lufox_horizontal_schwarz-blau.svg"),
+            ("dark", "lufox_horizontal_blau-weiss.svg"),
+        ):
+            sources = re.findall(r'<img class="brand-logo brand-logo--' + variant + r'" src="([^"]+)"', html)
+            if len(sources) != 1:
+                errors.append(f"{name}: the {variant} header logo appears {len(sources)} times, expected exactly once")
+            elif not sources[0].endswith(f"assets/logos/{logo_file}"):
+                errors.append(f"{name}: the {variant} header logo is {sources[0]}, expected assets/logos/{logo_file}")
+
+        # Self-hosted assets (logo images, web fonts) must exist; a missing font
+        # silently falls back to a system face and the page still "works".
+        local_assets = re.findall(r'<img\b[^>]*\bsrc="(?!https?:|data:)([^"]+)"', html)
+        local_assets += re.findall(r'url\((?!["\']?(?:https?:|data:))["\']?([^)"\']+)["\']?\)', html)
+        for asset in local_assets:
+            if not (page.parent / asset).resolve().is_file():
+                errors.append(f"{name}: references {asset}, which does not exist")
 
         # Every in-page anchor must resolve — a landing page whose table of
         # contents points nowhere fails silently for every visitor.
