@@ -69,4 +69,4 @@ Both run in CI on every push to `main`; a red gate blocks the deploy.
   "feature branches only" rule. No PR overhead is required for site edits.
 - Sign off every commit (`git commit -s`).
 - Pin all GitHub Actions to full commit SHAs (org policy enforces it);
-  netresearch-owned reusable workflows stay on `@main`.
+  Lufox-owned reusable workflows stay on `@main`.
