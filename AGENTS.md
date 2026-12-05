@@ -54,7 +54,10 @@ Both run in CI on every push to `main`; a red gate blocks the deploy.
   `index.html` (canonical/OG/JSON-LD), `robots.txt`, `sitemap.xml` and
   `llms.txt`; if the repo ever moves, change all of them together —
   `verify_site.py` pins them.
-- Preserve Netresearch brand colors, logo usage, and footer link.
+- Keep the Lufox design (lufox-branding skill): `--lx-*` colour tokens, the
+  Lufox logo files in `public/assets/logos/`, Manrope / IBM Plex fonts served
+  from `public/assets/fonts/`, and the dark footer with Impressum and
+  Datenschutz links.
 - Do not add secrets or deployment credentials to the repository.
 
 ## Deployment & Git
